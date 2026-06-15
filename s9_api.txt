@@ -1,0 +1,15 @@
+Running 1m test @ https://nexus-fibra.vercel.app/
+  4 threads and 40 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     1.12s   323.28ms   2.00s    69.03%
+    Req/Sec    10.95      8.49    70.00     68.22%
+  Latency Distribution
+     50%    1.11s 
+     75%    1.33s 
+     90%    1.54s 
+     99%    1.91s 
+  1694 requests in 1.00m, 55.67MB read
+  Socket errors: connect 0, read 0, write 0, timeout 183
+  Non-2xx or 3xx responses: 1694
+Requests/sec:     28.22
+Transfer/sec:      0.93MB

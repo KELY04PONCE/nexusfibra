@@ -1,0 +1,47 @@
+This is ApacheBench, Version 2.3 <$Revision: 1903618 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking nexus-fibra.vercel.app (be patient).....done
+
+
+Server Software:        Vercel
+Server Hostname:        nexus-fibra.vercel.app
+Server Port:            443
+SSL/TLS Protocol:       TLSv1.3,TLS_AES_128_GCM_SHA256,2048,128
+Server Temp Key:        X25519 253 bits
+TLS Server Name:        nexus-fibra.vercel.app
+
+Document Path:          /
+Document Length:        0 bytes
+
+Concurrency Level:      15
+Time taken for tests:   14.792 seconds
+Complete requests:      150
+Failed requests:        150
+   (Connect: 0, Receive: 0, Length: 150, Exceptions: 0)
+Non-2xx responses:      134
+Total transferred:      3434942 bytes
+HTML transferred:       3353790 bytes
+Requests per second:    10.14 [#/sec] (mean)
+Time per request:       1479.203 [ms] (mean)
+Time per request:       98.614 [ms] (mean, across all concurrent requests)
+Transfer rate:          226.77 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:      245  746 296.4    749    1429
+Processing:   251  626 287.3    639    2585
+Waiting:      219  554 204.2    551    1027
+Total:        501 1371 455.5   1413    3252
+
+Percentage of the requests served within a certain time (ms)
+  50%   1413
+  66%   1607
+  75%   1713
+  80%   1771
+  90%   1899
+  95%   1945
+  98%   2157
+  99%   2651
+ 100%   3252 (longest request)
